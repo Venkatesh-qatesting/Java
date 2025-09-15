@@ -1,0 +1,18 @@
+package Practice;
+import java.util.Scanner;
+
+class Count
+{
+public static void main(String[] args)
+	{
+	Scanner sc = new Scanner(System.in);
+	System.out.println("Enter a number to find the count");
+	int n = sc.nextInt();
+	int count = 0;
+	for( int i=1 ; i<=n; n=n/10)
+		{
+		count ++;
+		}
+		System.out.println("Count of numbers is :" + count);
+	}
+}
